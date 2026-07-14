@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Offsyllabus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">off<span>syllabus</span></a>
+    <nav class="tabs">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Modules</a>
+      <a href="signup.html">Join a Batch</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="wrap">
+      <p class="kicker">We reply within a few days</p>
+      <h1>Question, correction, or an idea for a module?</h1>
+      <p class="lead">This runs on a small team between classes, so replies aren't instant — but every message gets read.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap two-col">
+      <div class="paper">
+        <p class="section-sub">Send a message</p>
+        <form action="#" method="POST">
+          <div class="field">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" name="name" required>
+          </div>
+          <div class="field">
+            <label for="cemail">Email</label>
+            <input type="email" id="cemail" name="email" required>
+          </div>
+          <div class="field">
+            <label for="creason">Reason for writing in</label>
+            <select id="creason" name="reason">
+              <option value="general">General question</option>
+              <option value="correction">Correction on a module</option>
+              <option value="idea">Idea for a new module</option>
+              <option value="partnership">Campus partnership</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmessage">Message</label>
+            <textarea id="cmessage" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </div>
+
+      <div>
+        <p class="section-sub">Other ways to reach us</p>
+        <h2 class="section-title" style="font-size:1.5rem;">Straightforward, no ticket numbers</h2>
+        <table class="catalog" style="margin-top:18px;">
+          <tbody>
+            <tr><td>Email</td><td>hello@offsyllabus.example</td></tr>
+            <tr><td>Response time</td><td>2&ndash;3 working days</td></tr>
+            <tr><td>Campus visits</td><td>By request, subject to team availability</td></tr>
+          </tbody>
+        </table>
+        <p class="hint" style="margin-top:18px; color:var(--paper-dim);">This is a student project — for anything urgent involving your health, finances, or safety, please contact your campus support office or a relevant professional directly.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>&copy; 2026 Offsyllabus &mdash; a student project, not a company.</span>
+    <span><a href="about.html">About</a> &middot; <a href="signup.html">Join a Batch</a> &middot; <a href="index.html">Home</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

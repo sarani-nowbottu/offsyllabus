@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join a Batch — Offsyllabus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">off<span>syllabus</span></a>
+    <nav class="tabs">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Modules</a>
+      <a href="signup.html" class="active">Join a Batch</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="wrap">
+      <p class="kicker">Batch 04 &middot; forming now</p>
+      <h1>Join a batch, not a mailing list.</h1>
+      <p class="lead">Batches are small on purpose — 20 students, four weekly modules, one peer check-in. Fill this in and we'll place you in the next available batch for your interests.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="paper" style="max-width:720px;">
+        <p class="section-sub">Signup</p>
+        <h2 class="section-title" style="margin-bottom:26px;">Tell us where to place you</h2>
+
+        <form id="signupForm" action="#" method="POST" novalidate>
+
+          <fieldset>
+            <legend>Who you are</legend>
+            <div class="field">
+              <label for="fullName">Full name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g. Ananya Rao" required minlength="2">
+            </div>
+            <div class="field">
+              <label for="email">College email</label>
+              <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+              <p class="hint">We only use this to send batch updates — no spam, promise.</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Academic details</legend>
+            <div class="field">
+              <label for="year">Current year</label>
+              <select id="year" name="year" required>
+                <option value="" disabled selected>Select your year</option>
+                <option value="1">1st year</option>
+                <option value="2">2nd year</option>
+                <option value="3">3rd year</option>
+                <option value="4">4th year</option>
+                <option value="pg">Postgraduate</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="branch">Branch / course</label>
+              <input type="text" id="branch" name="branch" placeholder="e.g. CSE, Commerce, Mechanical">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Which modules interest you</legend>
+            <div class="check-row">
+              <label><input type="checkbox" name="modules" value="money"> Money, Handled</label>
+              <label><input type="checkbox" name="modules" value="time"> The 24-Hour Problem</label>
+              <label><input type="checkbox" name="modules" value="communication"> Say It Straight</label>
+              <label><input type="checkbox" name="modules" value="burnout"> Running on Empty</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Preferred batch timing</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="timing" value="morning" checked> Weekday mornings</label>
+              <label><input type="radio" name="timing" value="evening"> Weekday evenings</label>
+              <label><input type="radio" name="timing" value="weekend"> Weekends only</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Anything else</legend>
+            <div class="field">
+              <label for="notes">Tell us why you're joining (optional)</label>
+              <textarea id="notes" name="notes" placeholder="One or two lines is plenty."></textarea>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary">Submit signup</button>
+        </form>
+
+        <div id="confirmMsg" style="display:none; margin-top:22px; padding:16px 18px; background:#dcecdf; border-radius:6px; color:#2e6b45; font-family:var(--font-mono); font-size:0.85rem;">
+          You're on the list. Check your college email for your batch assignment within 3 days.
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>&copy; 2026 Offsyllabus &mdash; a student project, not a company.</span>
+    <span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="index.html">Home</a></span>
+  </div>
+</footer>
+
+<script>
+  // Simple client-side confirmation — this is a static demo, so we
+  // intercept submission instead of posting to a real server.
+  const form = document.getElementById('signupForm');
+  const confirmMsg = document.getElementById('confirmMsg');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    form.style.display = 'none';
+    confirmMsg.style.display = 'block';
+  });
+</script>
+
+</body>
+</html>
